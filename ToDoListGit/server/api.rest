@@ -1,0 +1,71 @@
+POST http://localhost:3000/userapi/register HTTP/1.1
+content-type: application/json
+
+{
+  "email": "p@gmail.com",
+  "password": "111",
+  "phone": "8156021050"
+}
+
+
+###
+POST http://localhost:3000/userapi/auth HTTP/1.1
+content-type: application/json
+
+{
+  "email": "abc@gmail.com",
+  "password": "12345"
+}
+
+
+###
+GET  http://localhost:3000/userapi/all HTTP/1.1
+content-type: application/json
+
+{}
+
+
+###
+POST http://localhost:3000/todoapi/addTask HTTP/1.1
+content-type: application/json
+
+{
+  "userId": "1",
+  "task": "study",
+  "date": "06-12-25"
+}
+
+
+###
+GET http://localhost:3000/todoapi/getTask HTTP/1.1
+content-type: application/json
+
+{}
+
+
+###
+GET http://localhost:3000/todoapi/getOne?id=6933f5b80101b2f75fcf7b4c HTTP/1.1
+content-type: application/json
+
+{}
+
+
+###
+GET http://localhost:3000/todoapi/deleteOne?id=69342493a56fa489a606a22a HTTP/1.1
+content-type: application/json
+
+{}
+
+
+###
+PUT http://localhost:3000/todoapi/editOne HTTP/1.1
+content-type: application/json
+
+{}
+
+
+###
+GET http://localhost:3000/todoapi/checkLogin HTTP/1.1
+content-type: application/json
+
+{}
